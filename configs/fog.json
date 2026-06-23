@@ -1,0 +1,46 @@
+{
+  "animation_name": "fog-idle",
+  "frame_count": 8,
+  "frame_width": 400,
+  "frame_height": 400,
+  "fps": 10,
+  "padding": 40,
+  "resampling": "lanczos",
+
+  "effects": {
+    "translate_x": {
+      "enabled": true,
+      "amplitude": 5,
+      "phase_offset": 0
+    },
+    "translate_y": {
+      "enabled": true,
+      "amplitude": 12,
+      "phase_offset": 0
+    },
+    "rotation": {
+      "enabled": true,
+      "amplitude": 3,
+      "phase_offset": 0
+    },
+    "scale": {
+      "enabled": true,
+      "amplitude": 0.03,
+      "phase_offset": 1.5708
+    },
+    "glow": {
+      "enabled": true,
+      "color": "#AADDFF",
+      "blur_radius": 22,
+      "minimum_intensity": 0.3,
+      "maximum_intensity": 0.75,
+      "phase_offset": 1.5708
+    }
+  },
+
+  "spritesheet": {
+    "layout": "horizontal",
+    "columns": 8,
+    "spacing": 0
+  }
+}
